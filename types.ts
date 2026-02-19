@@ -25,13 +25,6 @@ export interface GameResult {
   }[];
 }
 
-export interface RankingEntry {
-  name: string;
-  score: number;
-  date: string;
-}
-
-// Added AIReview interface to resolve the import error in geminiService.ts
 export interface AIReview {
   summary: string;
   strength: string;
